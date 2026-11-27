@@ -1,0 +1,23 @@
+# Dependencies & Python virtual environment
+node_modules/
+.venv/
+
+# User inputs, generated runs & rendered outputs
+inputs/*
+!inputs/.gitkeep
+runs/*
+!runs/.gitkeep
+public/runs/
+!public/bgm/.gitkeep
+out/
+dist/
+build/
+*.mp4
+
+# Python caches
+__pycache__/
+*.pyc
+
+# OS & local env
+.DS_Store
+.env
